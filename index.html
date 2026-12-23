@@ -268,7 +268,7 @@
   <div class="sector-card"><div class="sector-title">6. እውቀት እና ሙያ (Career & Education) - "ስኬት"</div><input type="text" id="g6" value="ተመስገን፤ እውቀቴን ያዳበርኩበት አእምሮዬ የበለጸገ ነው።"><div class="photo-inputs-grid"><input type="file" id="img6_1" accept="image/*"><input type="file" id="img6_2" accept="image/*"><input type="file" id="img6_3" accept="image/*"></div></div>
   <div class="sector-card"><div class="sector-title">7. የራዕይ ህይወት (Vision & Purpose) - "ርህራሄ"</div><input type="text" id="g7" value="ተመስገን፤ ትልቅ ራዕይ ኖሮኝ ለሀገሬና ለትውልድ የምተርፍ ሰው ነኝ።"><div class="photo-inputs-grid"><input type="file" id="img7_1" accept="image/*"><input type="file" id="img7_2" accept="image/*"><input type="file" id="img7_3" accept="image/*"></div></div>
 
-  <button class="btn" id="generateBtn" onclick="generateDreamBoard()">ድሪም ቦርዴን በከፍተኛ ጥራት አዘጋጅ ✨</button>
+  <button type="button" class="btn" id="generateBtn" onclick="generateDreamBoard()">ድሪም ቦርዴን በከፍተኛ ጥራት አዘጋጅ ✨</button>
   <div id="statusText" style="text-align: center; margin-top: 10px; color: #f1c40f; font-weight: bold;"></div>
 
   <div class="canvas-container" id="resultArea">
@@ -284,7 +284,7 @@
       <div class="vip-gift-item">📚 <strong>ስጦታ 3፦</strong> የ7 ጥያቄዎች ስማርት መጽሐፍ መራጭ + የPDF ማጠቃለያ ላይብረሪ።</div>
     </div>
     <div style="background: rgba(15, 23, 42, 0.95); padding: 18px; border-radius: 14px; border: 1px solid #d4af37; text-align: center;">
-      <button class="btn" style="background: linear-gradient(135deg, #10b981, #059669); color: white;" onclick="openPaymentModal()">ሁሉንም ጥቅሎች በ 200 ብር አውርድ 🚀</button>
+      <button type="button" class="btn" style="background: linear-gradient(135deg, #10b981, #059669); color: white;" onclick="openPaymentModal()">ሁሉንም ጥቅሎች በ 200 ብር አውርድ 🚀</button>
     </div>
   </div>
 
@@ -314,7 +314,7 @@
     <input type="text" id="cardName" value="ዮሐንስ መዝገቡ" oninput="renderBusinessCard()">
     <input type="text" id="cardTitle" value="FOUNDER & MANAGING DIRECTOR" oninput="renderBusinessCard()">
     <input type="text" id="cardPhone" value="+251 948 622 684" oninput="renderBusinessCard(); updateQR();">
-    <input type="text" id="qrCustomLink" value="[https://t.me/Johni888](https://t.me/Johni888)" oninput="renderBusinessCard(); updateQR();">
+    <input type="text" id="qrCustomLink" value="https://t.me/Johni888" oninput="renderBusinessCard(); updateQR();">
     <input type="text" id="cardEmail" value="contact@balayuteyta.com" oninput="renderBusinessCard()">
     <input type="text" id="cardWebsite" value="balayuteyta.com" oninput="renderBusinessCard()">
     <input type="text" id="cardAddress" value="Addis Ababa, Ethiopia" oninput="renderBusinessCard()">
@@ -323,12 +323,12 @@
     <div style="text-align: center; margin-top: 15px;">
       <canvas id="cardCanvas" width="1050" height="600" style="width: 100%; border-radius: 14px;"></canvas>
     </div>
-    <button class="btn" style="background: linear-gradient(135deg, #10b981, #059669); color: #fff;" onclick="openCardDownloadModal()">ቢዝነስ ካርድ አውርድ 📥</button>
+    <button type="button" class="btn" style="background: linear-gradient(135deg, #10b981, #059669); color: #fff;" onclick="openCardDownloadModal()">ቢዝነስ ካርድ አውርድ 📥</button>
 
     <div style="margin-top: 25px; border-top: 1px dashed #334155; padding-top: 15px; text-align: center;">
       <h4>📱 ስማርት QR ኮድ</h4>
       <img id="qrImageTag" src="" style="width: 170px; height: 170px; background: #fff; padding: 10px; border-radius: 14px; margin: 10px auto; display: block;" alt="QR Code">
-      <button class="btn" style="background: #4f46e5; color: #fff; width: auto; padding: 10px 24px;" onclick="openQRDownloadModal()">QR ኮድ አውርድ 📥</button>
+      <button type="button" class="btn" style="background: #4f46e5; color: #fff; width: auto; padding: 10px 24px;" onclick="openQRDownloadModal()">QR ኮድ አውርድ 📥</button>
     </div>
 
     <div style="margin-top: 30px; border-top: 1px dashed #334155; padding-top: 20px;">
@@ -367,8 +367,8 @@
     <div class="account-card" style="border-left: 4px solid #38bdf8;"><div>🏦 አቢሲኒያ</div><div class="acc-number">65168049</div><small>ዮሐንስ መዝገቡ</small></div>
     <div class="account-card" style="border-left: 4px solid #f97316;"><div>🏦 ኦሮሚያ ህብረት ስራ</div><div class="acc-number">1011000083793</div><small>ዮሐንስ መዝገቡ</small></div>
     <input type="text" id="txnInput" placeholder="የትራንዛክሽን ቁጥር" style="text-align:center;text-transform:uppercase;">
-    <button class="btn" style="background: linear-gradient(135deg, #10b981, #059669); color: white;" onclick="verifyPayment()">አረጋግጥና አውርድ 🚀</button>
-    <button class="btn" style="background: #334155; color: #cbd5e1;" onclick="closeModal()">ይቅር</button>
+    <button type="button" class="btn" style="background: linear-gradient(135deg, #10b981, #059669); color: white;" onclick="verifyPayment()">አረጋግጥና አውርድ 🚀</button>
+    <button type="button" class="btn" style="background: #334155; color: #cbd5e1;" onclick="closeModal()">ይቅር</button>
   </div>
 </div>
 
@@ -376,8 +376,8 @@
   <div class="modal-content">
     <h3 style="color: #10b981;">ክፍያው ተረጋግጧል! 🎉</h3>
     <img id="cleanBoardPreview" class="saved-image-preview" src="" alt="Dream Board">
-    <button class="btn" style="background: #f59e0b; color: #0b0f19;" onclick="openImageInNewTab('cleanBoardPreview')">በትልቁ ክፈት 🔍</button>
-    <button class="btn" style="background: #10b981; color: #fff;" onclick="unlockFreeBonus()">ስጦታዎቼን ክፈት 👉</button>
+    <button type="button" class="btn" style="background: #f59e0b; color: #0b0f19;" onclick="openImageInNewTab('cleanBoardPreview')">በትልቁ ክፈት 🔍</button>
+    <button type="button" class="btn" style="background: #10b981; color: #fff;" onclick="unlockFreeBonus()">ስጦታዎቼን ክፈት 👉</button>
   </div>
 </div>
 
@@ -385,7 +385,7 @@
   <div class="modal-content">
     <h3 style="color: #10b981;">ቢዝነስ ካርድ 🪪</h3>
     <img id="cardPreviewImg" class="saved-image-preview" src="" alt="Card">
-    <button class="btn" style="background: #334155; color: #fff;" onclick="document.getElementById('cardDownloadModal').style.display='none'">ዝጋ</button>
+    <button type="button" class="btn" style="background: #334155; color: #fff;" onclick="document.getElementById('cardDownloadModal').style.display='none'">ዝጋ</button>
   </div>
 </div>
 
@@ -393,7 +393,7 @@
   <div class="modal-content">
     <h3 style="color: #818cf8;">QR ኮድ 📱</h3>
     <img id="qrPopImg" class="saved-image-preview" style="max-height:220px;" src="" alt="QR">
-    <button class="btn" style="background: #334155; color: #fff;" onclick="document.getElementById('qrDownloadModal').style.display='none'">ዝጋ</button>
+    <button type="button" class="btn" style="background: #334155; color: #fff;" onclick="document.getElementById('qrDownloadModal').style.display='none'">ዝጋ</button>
   </div>
 </div>
 
@@ -408,37 +408,44 @@ const TG_CHAT_ID = "1230396565";
 const innerValues = ["ፍቅር", "ደስታ", "ሰላም", "ጤና", "መተራረፍ", "ስኬት", "ርህራሄ"];
 
 const nlpBooks = [
-  { title: "Frogs into Princes (የNLP መሠረት)", author: "Richard Bandler & John Grinder", tag: "NLP", category: "nlp", cover: "[https://covers.openlibrary.org/b/isbn/0911226192-M.jpg](https://covers.openlibrary.org/b/isbn/0911226192-M.jpg)", summary: "አእምሮን እንደገና ማደራጀት፣ የውስጥ ፍርሃትን ማጥፋትና ፈጣን የባህሪ ለውጥ ማምጣት።", actionPlan: "በየቀኑ አንድ ገደብ ያለው እምነትህን ለይተህ ወደ ጥያቄ ቀይር።" },
-  { title: "Unlimited Power (ገደብ አልባ ኃይል)", author: "Anthony Robbins", tag: "NLP", category: "nlp", cover: "[https://covers.openlibrary.org/b/isbn/0684845776-M.jpg](https://covers.openlibrary.org/b/isbn/0684845776-M.jpg)", summary: "አእምሮን፣ እምነትን፣ አካልንና ቋንቋን ለከፍተኛ ስኬት ፕሮግራም ማድረግ።", actionPlan: "የተስፋ መቁረጥ ስሜት ሲመጣ ቀጥ ብለህ ተቀመጥና 3 ጥልቅ ትንፋሽ ውሰድ።" },
-  { title: "Heart of the Mind", author: "Connirae Andreas & Steve Andreas", tag: "NLP", category: "nlp", cover: "[https://covers.openlibrary.org/b/isbn/0911226311-M.jpg](https://covers.openlibrary.org/b/isbn/0911226311-M.jpg)", summary: "አስጨናቂ ትውስታዎችንና ጥርጣሬን በNLP ወደ አዎንታዊ ጉልበት መቀየር።", actionPlan: "ራስህን ስትወቅስ የውስጥ ድምጽህን ቃና አስተካክል።" }
+  { title: "Frogs into Princes (የNLP መሠረት)", author: "Richard Bandler & John Grinder", tag: "NLP", category: "nlp", cover: "https://covers.openlibrary.org/b/isbn/0911226192-M.jpg", summary: "አእምሮን እንደገና ማደራጀት፣ የውስጥ ፍርሃትን ማጥፋትና ፈጣን የባህሪ ለውጥ ማምጣት።", actionPlan: "በየቀኑ አንድ ገደብ ያለው እምነትህን ለይተህ ወደ ጥያቄ ቀይር።" },
+  { title: "Unlimited Power (ገደብ አልባ ኃይል)", author: "Anthony Robbins", tag: "NLP", category: "nlp", cover: "https://covers.openlibrary.org/b/isbn/0684845776-M.jpg", summary: "አእምሮን፣ እምነትን፣ አካልንና ቋንቋን ለከፍተኛ ስኬት ፕሮግራም ማድረግ።", actionPlan: "የተስፋ መቁረጥ ስሜት ሲመጣ ቀጥ ብለህ ተቀመጥና 3 ጥልቅ ትንፋሽ ውሰድ።" },
+  { title: "Heart of the Mind", author: "Connirae Andreas & Steve Andreas", tag: "NLP", category: "nlp", cover: "https://covers.openlibrary.org/b/isbn/0911226311-M.jpg", summary: "አስጨናቂ ትውስታዎችንና ጥርጣሬን በNLP ወደ አዎንታዊ ጉልበት መቀየር።", actionPlan: "ራስህን ስትወቅስ የውስጥ ድምጽህን ቃና አስተካክል።" }
 ];
 const localBooks = [
-  { title: "1. ኑሮ እንደ እሸት", author: "ዶ/ር ምህረት ደበበ", tag: "Local", category: "local", cover: "[https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=150&q=80](https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=150&q=80)", summary: "የአስተሳሰብ ብስለት እና ሚዛናዊ ህይወት።", actionPlan: "በየቀኑ 10 ደቂቃ ያለ ስልክ በዝምታ ተቀመጥ።" },
-  { title: "2. የራስህ ጠበቃ", author: "ካሌብ አዳም", tag: "Local", category: "local", cover: "[https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=150&q=80](https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=150&q=80)", summary: "ከጥፋተኝነት ነፃ ወጥቶ ለራስ መሪ መሆን።", actionPlan: "አስተያየቶችን እንደ መረጃ ብቻ መዝግብ።" },
-  { title: "3. ህልም አለኝ", author: "ዳዊት ድሪምስ", tag: "Local", category: "local", cover: "[https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=150&q=80](https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=150&q=80)", summary: "ህልምን ወደ ተግባር መለወጥ።", actionPlan: "የ90 ቀን ግብህን ጻፍና ዛሬ 1 እርምጃ ውሰድ።" }
+  { title: "1. ኑሮ እንደ እሸት", author: "ዶ/ር ምህረት ደበበ", tag: "Local", category: "local", cover: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=150&q=80", summary: "የአስተሳሰብ ብስለት እና ሚዛናዊ ህይወት።", actionPlan: "በየቀኑ 10 ደቂቃ ያለ ስልክ በዝምታ ተቀመጥ።" },
+  { title: "2. የራስህ ጠበቃ", author: "ካሌብ አዳም", tag: "Local", category: "local", cover: "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=150&q=80", summary: "ከጥፋተኝነት ነፃ ወጥቶ ለራስ መሪ መሆን።", actionPlan: "አስተያየቶችን እንደ መረጃ ብቻ መዝግብ።" },
+  { title: "3. ህልም አለኝ", author: "ዳዊት ድሪምስ", tag: "Local", category: "local", cover: "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=150&q=80", summary: "ህልምን ወደ ተግባር መለወጥ።", actionPlan: "የ90 ቀን ግብህን ጻፍና ዛሬ 1 እርምጃ ውሰድ።" }
 ];
 const globalBooks = [
-  { title: "1. Think and Grow Rich", author: "Napoleon Hill", tag: "Global", category: "global", cover: "[https://covers.openlibrary.org/b/isbn/1585424331-M.jpg](https://covers.openlibrary.org/b/isbn/1585424331-M.jpg)", summary: "ግልጽ ራዕይ፣ እምነትና ፅናት።", actionPlan: "የገንዘብ ግብህን ጻፍና በቀን ሁለት ጊዜ አንብብ።" },
-  { title: "2. Atomic Habits", author: "James Clear", tag: "Global", category: "global", cover: "[https://covers.openlibrary.org/b/isbn/0735211299-M.jpg](https://covers.openlibrary.org/b/isbn/0735211299-M.jpg)", summary: "1% ጥቃቅን ልማዶች ወደ ግዙፍ ውጤት።", actionPlan: "አዲስ ልማድን ከነባር ልማድ ጋር አያይዝ።" },
-  { title: "3. 7 Habits of Highly Effective People", author: "Stephen R. Covey", tag: "Global", category: "global", cover: "[https://covers.openlibrary.org/b/isbn/0743269519-M.jpg](https://covers.openlibrary.org/b/isbn/0743269519-M.jpg)", summary: "ውጤታማነትና መሪነት።", actionPlan: "ጠቃሚ ስራዎችን ቅድሚያ ስጥ።" }
+  { title: "1. Think and Grow Rich", author: "Napoleon Hill", tag: "Global", category: "global", cover: "https://covers.openlibrary.org/b/isbn/1585424331-M.jpg", summary: "ግልጽ ራዕይ፣ እምነትና ፅናት።", actionPlan: "የገንዘብ ግብህን ጻፍና በቀን ሁለት ጊዜ አንብብ።" },
+  { title: "2. Atomic Habits", author: "James Clear", tag: "Global", category: "global", cover: "https://covers.openlibrary.org/b/isbn/0735211299-M.jpg", summary: "1% ጥቃቅን ልማዶች ወደ ግዙፍ ውጤት።", actionPlan: "አዲስ ልማድን ከነባር ልማድ ጋር አያይዝ።" },
+  { title: "3. 7 Habits of Highly Effective People", author: "Stephen R. Covey", tag: "Global", category: "global", cover: "https://covers.openlibrary.org/b/isbn/0743269519-M.jpg", summary: "ውጤታማነትና መሪነት።", actionPlan: "ጠቃሚ ስራዎችን ቅድሚያ ስጥ።" }
 ];
 const salesBooks = [
-  { title: "1. $100M Offers", author: "Alex Hormozi", tag: "Sales", category: "sales", cover: "[https://covers.openlibrary.org/b/isbn/1737475731-M.jpg](https://covers.openlibrary.org/b/isbn/1737475731-M.jpg)", summary: "ማራኪ የቢዝነስ አቅርቦት መፍጠር።", actionPlan: "በምርትህ ላይ 2 ነፃ ቦነስ ጨምር።" },
-  { title: "2. $100M Leads", author: "Alex Hormozi", tag: "Sales", category: "sales", cover: "[https://covers.openlibrary.org/b/isbn/1737475715-M.jpg](https://covers.openlibrary.org/b/isbn/1737475715-M.jpg)", summary: "ገዥ ደንበኞችን ማግኘት።", actionPlan: "በየቀኑ 20 አዳዲስ ሰዎችን አነጋግር።" },
-  { title: "3. Pitch Anything", author: "Oren Klaff", tag: "Sales", category: "sales", cover: "[https://covers.openlibrary.org/b/isbn/0071752854-M.jpg](https://covers.openlibrary.org/b/isbn/0071752854-M.jpg)", summary: "ሃሳብን አሳምኖ ውል መጨረስ።", actionPlan: "የ60 ሰከንድ መግቢያ አዘጋጅ።" }
+  { title: "1. $100M Offers", author: "Alex Hormozi", tag: "Sales", category: "sales", cover: "https://covers.openlibrary.org/b/isbn/1737475731-M.jpg", summary: "ማራኪ የቢዝነስ አቅርቦት መፍጠር።", actionPlan: "በምርትህ ላይ 2 ነፃ ቦነስ ጨምር።" },
+  { title: "2. $100M Leads", author: "Alex Hormozi", tag: "Sales", category: "sales", cover: "https://covers.openlibrary.org/b/isbn/1737475715-M.jpg", summary: "ገዥ ደንበኞችን ማግኘት።", actionPlan: "በየቀኑ 20 አዳዲስ ሰዎችን አነጋግር።" },
+  { title: "3. Pitch Anything", author: "Oren Klaff", tag: "Sales", category: "sales", cover: "https://covers.openlibrary.org/b/isbn/0071752854-M.jpg", summary: "ሃሳብን አሳምኖ ውል መጨረስ።", actionPlan: "የ60 ሰከንድ መግቢያ አዘጋጅ።" }
 ];
 const networkBooks = [
-  { title: "1. Go Pro (7 Steps)", author: "Eric Worre", tag: "Network", category: "network", cover: "[https://covers.openlibrary.org/b/isbn/0988667908-M.jpg](https://covers.openlibrary.org/b/isbn/0988667908-M.jpg)", summary: "ሙያዊ የኔትወርክ ስራ።", actionPlan: "የ100 ስሞች ዝርዝር አዘጋጅ።" },
-  { title: "2. The Business of the 21st Century", author: "Robert Kiyosaki", tag: "Network", category: "network", cover: "[https://covers.openlibrary.org/b/isbn/1607740049-M.jpg](https://covers.openlibrary.org/b/isbn/1607740049-M.jpg)", summary: "ዘመናዊ የሀብት ሞዴል።", actionPlan: "የንግድ እድሉን ከጊዜ ነፃነት ጋር አያይዝ።" },
-  { title: "3. How to Win Friends", author: "Dale Carnegie", tag: "Network", category: "network", cover: "[https://covers.openlibrary.org/b/isbn/0671027034-M.jpg](https://covers.openlibrary.org/b/isbn/0671027034-M.jpg)", summary: "ጠንካራ ወዳጅነትና ተደማጭነት።", actionPlan: "ስለ ሌላው ሰው ፍላጎት በትኩረት ጠይቅ።" }
+  { title: "1. Go Pro (7 Steps)", author: "Eric Worre", tag: "Network", category: "network", cover: "https://covers.openlibrary.org/b/isbn/0988667908-M.jpg", summary: "ሙያዊ የኔትወርክ ስራ።", actionPlan: "የ100 ስሞች ዝርዝር አዘጋጅ።" },
+  { title: "2. The Business of the 21st Century", author: "Robert Kiyosaki", tag: "Network", category: "network", cover: "https://covers.openlibrary.org/b/isbn/1607740049-M.jpg", summary: "ዘመናዊ የሀብት ሞዴል።", actionPlan: "የንግድ እድሉን ከጊዜ ነፃነት ጋር አያይዝ።" },
+  { title: "3. How to Win Friends", author: "Dale Carnegie", tag: "Network", category: "network", cover: "https://covers.openlibrary.org/b/isbn/0671027034-M.jpg", summary: "ጠንካራ ወዳጅነትና ተደማጭነት።", actionPlan: "ስለ ሌላው ሰው ፍላጎት በትኩረት ጠይቅ።" }
 ];
 const allBooks = [...nlpBooks, ...localBooks, ...globalBooks, ...salesBooks, ...networkBooks];
+
+function setStatus(msg, isError = false) {
+  const el = document.getElementById('statusText');
+  if (!el) return;
+  el.style.color = isError ? '#f87171' : '#f1c40f';
+  el.textContent = msg;
+}
 
 function createBookCardHTML(book) {
   const encodedTitle = encodeURIComponent(book.title);
   return `
     <div class="book-card">
-      <img class="book-cover" src="${book.cover}" alt="${book.title}" onerror="this.src='[https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=150&q=80](https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=150&q=80)'">
+      <img class="book-cover" src="${book.cover}" alt="${book.title}" onerror="this.src='https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=150&q=80'">
       <div class="book-info">
         <span class="book-tag">${book.tag}</span>
         <h4 class="book-title">${book.title}</h4>
@@ -521,11 +528,137 @@ function readImg(file) {
   return new Promise(resolve => {
     if (!file) return resolve(null);
     const r = new FileReader();
-    r.onload = e => { const img = new Image(); img.onload = () => resolve(img); img.onerror = () => resolve(null); img.src = e.target.result; };
+    r.onload = e => {
+      const img = new Image();
+      img.onload = () => resolve(img);
+      img.onerror = () => resolve(null);
+      img.src = e.target.result;
+    };
+    r.onerror = () => resolve(null);
     r.readAsDataURL(file);
   });
 }
 function loadImgByUrl(url) {
   return new Promise(resolve => {
-    const img = new Image(); img.crossOrigin = "anonymous";
-    img.onload = () => resolve(img); img.
+    const img = new Image();
+    img.crossOrigin = "anonymous";
+    img.onload = () => resolve(img);
+    img.onerror = () => resolve(null);
+    img.src = url;
+  });
+}
+function drawCurvedText(ctx, text, cx, cy, radius, startAngle, endAngle, color) {
+  ctx.save(); ctx.fillStyle = color; ctx.font = "bold 24px sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  const chars = (text || "").split(""); if (!chars.length) return ctx.restore();
+  const angleStep = Math.min((endAngle - startAngle) / (chars.length + 1), 0.032);
+  const startCharAngle = (startAngle + endAngle) / 2 - ((chars.length - 1) * angleStep) / 2;
+  chars.forEach((ch, idx) => {
+    const a = startCharAngle + idx * angleStep;
+    ctx.save(); ctx.translate(cx + Math.cos(a) * radius, cy + Math.sin(a) * radius); ctx.rotate(a + Math.PI / 2); ctx.fillText(ch, 0, 0); ctx.restore();
+  });
+  ctx.restore();
+}
+function renderClippedImage(ctx, img, cx, cy, rIn, rOut, a1, a2) {
+  ctx.save(); ctx.beginPath(); ctx.arc(cx, cy, rOut, a1, a2); ctx.arc(cx, cy, rIn, a2, a1, true); ctx.closePath(); ctx.clip();
+  const aMid = (a1 + a2) / 2, rMid = (rIn + rOut) / 2, span = Math.max(rOut - rIn, rMid * (a2 - a1)) * 1.6;
+  ctx.drawImage(img, cx + Math.cos(aMid) * rMid - span / 2, cy + Math.sin(aMid) * rMid - span / 2, span, span);
+  ctx.restore();
+}
+async function renderBoard(withWatermark = true) {
+  const canvas = document.getElementById('boardCanvas'), ctx = canvas.getContext('2d');
+  ctx.fillStyle = document.getElementById('bgColor').value; ctx.fillRect(0, 0, canvas.width, canvas.height);
+  const cx = canvas.width / 2, cy = canvas.height / 2, outerRadius = 400, innerRadius = 150, textRadius = 475;
+  const userFile = document.getElementById('userPhoto')?.files?.[0] || null;
+  const userImg = userFile ? await readImg(userFile) : null;
+
+  for (let i = 0; i < 7; i++) {
+    const a1 = i * ((Math.PI * 2) / 7) - Math.PI / 2, a2 = a1 + ((Math.PI * 2) / 7), mid = (a1 + a2) / 2;
+    const imgs = [];
+    for (let k = 1; k <= 3; k++) {
+      const inputEl = document.getElementById(`img${i + 1}_${k}`);
+      const f = inputEl?.files?.[0] || null;
+      if (f) {
+        const im = await readImg(f);
+        if (im) imgs.push(im);
+      }
+    }
+    ctx.save(); ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, outerRadius, a1, a2); ctx.closePath(); ctx.clip();
+    ctx.fillStyle = "#334155"; ctx.fill();
+    if (imgs[0]) renderClippedImage(ctx, imgs[0], cx, cy, innerRadius, outerRadius, a1, a2);
+    ctx.restore();
+    drawCurvedText(ctx, document.getElementById(`g${i + 1}`)?.value || "", cx, cy, textRadius, a1, a2, document.getElementById('textColor').value);
+    ctx.fillStyle = "#0f172a"; ctx.font = "bold 16px sans-serif"; ctx.textAlign = "center";
+    ctx.fillText(innerValues[i], cx + Math.cos(mid) * (innerRadius + 24), cy + Math.sin(mid) * (innerRadius + 24));
+  }
+  if (userImg) {
+    ctx.save(); ctx.beginPath(); ctx.arc(cx, cy, innerRadius, 0, Math.PI * 2); ctx.clip();
+    ctx.drawImage(userImg, cx - innerRadius, cy - innerRadius, innerRadius * 2, innerRadius * 2); ctx.restore();
+  }
+  if (withWatermark) {
+    ctx.save(); ctx.translate(cx, cy); ctx.rotate(-Math.PI / 4); ctx.fillStyle = "rgba(220,38,38,0.45)"; ctx.font = "bold 44px sans-serif"; ctx.textAlign = "center";
+    ctx.fillText("🔒 ናሙና / ለማውረድ 200 ብር ይክፈሉ", 0, 0); ctx.restore();
+  }
+}
+async function generateDreamBoard() {
+  const btn = document.getElementById('generateBtn');
+  try {
+    if (!document.getElementById('userPhoto')?.files?.[0]) {
+      setStatus("እባክዎ መጀመሪያ የመሃሉን ዋና ፎቶ ይምረጡ!", true);
+      alert("እባክዎ መጀመሪያ የመሃሉን ዋና ፎቶ ይምረጡ!");
+      return;
+    }
+    if (btn) btn.disabled = true;
+    setStatus("ድሪም ቦርድ እየተዘጋጀ ነው... ⏳");
+    document.getElementById('resultArea').style.display = 'block';
+    await renderBoard(true);
+    setStatus("ድሪም ቦርድ በተሳካ ሁኔታ ተዘጋጅቷል! ✅");
+  } catch (err) {
+    setStatus("ስህተት፦ " + (err?.message || err), true);
+    alert("ስህተት፦ " + (err?.message || err));
+  } finally {
+    if (btn) btn.disabled = false;
+  }
+}
+function openPaymentModal() { document.getElementById('payModal').style.display = 'flex'; }
+function closeModal() { document.getElementById('payModal').style.display = 'none'; }
+async function verifyPayment() {
+  const txn = document.getElementById('txnInput').value.trim().toUpperCase();
+  if (!/^[A-Z0-9]{4,18}$/.test(txn)) return alert("ትክክለኛ የትራንዛክሽን ቁጥር ያስገቡ!");
+  const dbCode = document.getElementById('coachCodeInput').value.trim().toUpperCase() || "NONE";
+  try {
+    await fetch(`https://api.telegram.org/bot${TG_BOT_TOKEN}/sendMessage`, {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ chat_id: TG_CHAT_ID, text: `🔔 200 ብር ክፍያ: ${txn} (${dbCode})` })
+    });
+  } catch (e) {}
+  closeModal();
+  await renderBoard(false);
+  document.getElementById('cleanBoardPreview').src = document.getElementById('boardCanvas').toDataURL('image/png');
+  document.getElementById('downloadModal').style.display = 'flex';
+}
+function openImageInNewTab(id) { const src = document.getElementById(id).src; if (src) window.open(src, '_blank'); }
+function unlockFreeBonus() {
+  document.getElementById('downloadModal').style.display = 'none';
+  document.getElementById('freeGiftsArea').style.display = 'block';
+  applySelectedTheme(); updateQR(); renderAllLibraries();
+}
+async function renderBusinessCard() {
+  const canvas = document.getElementById('cardCanvas'), ctx = canvas.getContext('2d');
+  ctx.fillStyle = document.getElementById('cardBgColor').value; ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.fillStyle = document.getElementById('cardTextColor').value; ctx.font = "bold 40px sans-serif";
+  ctx.fillText(document.getElementById('cardName').value, 80, 150);
+  ctx.fillStyle = document.getElementById('cardAccentColor').value; ctx.font = "bold 20px sans-serif";
+  ctx.fillText(document.getElementById('cardPhone').value, 80, 220);
+  const qrImg = await loadImgByUrl(`https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=${encodeURIComponent(document.getElementById('qrCustomLink').value)}`);
+  if (qrImg) ctx.drawImage(qrImg, canvas.width - 260, 160, 180, 180);
+}
+function updateQR() {
+  const url = `https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=${encodeURIComponent(document.getElementById('qrCustomLink').value)}`;
+  document.getElementById('qrImageTag').src = url; document.getElementById('qrPopImg').src = url;
+}
+function openCardDownloadModal() { document.getElementById('cardPreviewImg').src = document.getElementById('cardCanvas').toDataURL('image/png'); document.getElementById('cardDownloadModal').style.display = 'flex'; }
+function openQRDownloadModal() { document.getElementById('qrDownloadModal').style.display = 'flex'; }
+window.addEventListener('DOMContentLoaded', renderAllLibraries);
+</script>
+</body>
+</html>
