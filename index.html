@@ -65,16 +65,37 @@
     label { display: block; font-size: 12px; color: #cbd5e1; margin-bottom: 5px; font-weight: 600; }
     input[type="text"], input[type="file"], select {
       width: 100%;
-      padding: 11px;
+      min-width: 0;
+      max-width: 100%;
+      padding: 10px 8px;
       border-radius: 8px;
       border: 1px solid #334155;
       background: #0f172a;
       color: #fff;
-      font-size: 13px;
+      font-size: 12px;
       margin-bottom: 8px;
       outline: none;
     }
-    .photo-inputs-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-bottom: 6px; }
+    .photo-inputs-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 6px;
+      width: 100%;
+    }
+    .photo-inputs-grid input[type="file"] {
+      margin-bottom: 0;
+      padding: 8px 6px;
+      font-size: 11px;
+      position: relative;
+      z-index: 1;
+    }
+    @media (max-width: 520px) {
+      .photo-inputs-grid {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+    }
     .color-row { display: flex; align-items: center; gap: 15px; margin-bottom: 10px; }
     .color-item { display: flex; flex-direction: column; align-items: flex-start; }
     input[type="color"] { border: none; width: 45px; height: 40px; border-radius: 8px; cursor: pointer; background: none; }
@@ -103,7 +124,7 @@
       margin-top: 8px;
     }
     .canvas-container { margin-top: 20px; text-align: center; display: none; width: 100%; }
-    canvas { max-width: 100%; height: auto; border-radius: 14px; }
+    canvas { max-width: 100%; height: auto; border-radius: 14px; background: #091b29; }
     .vip-offer-card {
       background: linear-gradient(145deg, #1e1b4b 0%, #0f172a 100%);
       border: 2px solid #818cf8;
@@ -317,23 +338,3 @@
     <input type="text" id="qrCustomLink" value="https://t.me/Johni888" oninput="renderBusinessCard(); updateQR();">
     <input type="text" id="cardEmail" value="contact@balayuteyta.com" oninput="renderBusinessCard()">
     <input type="text" id="cardWebsite" value="balayuteyta.com" oninput="renderBusinessCard()">
-    <input type="text" id="cardAddress" value="Addis Ababa, Ethiopia" oninput="renderBusinessCard()">
-    <input type="file" id="cardLogo" accept="image/*" onchange="renderBusinessCard()">
-
-    <div style="text-align: center; margin-top: 15px;">
-      <canvas id="cardCanvas" width="1050" height="600" style="width: 100%; border-radius: 14px;"></canvas>
-    </div>
-    <button type="button" class="btn" style="background: linear-gradient(135deg, #10b981, #059669); color: #fff;" onclick="openCardDownloadModal()">ቢዝነስ ካርድ አውርድ 📥</button>
-
-    <div style="margin-top: 25px; border-top: 1px dashed #334155; padding-top: 15px; text-align: center;">
-      <h4>📱 ስማርት QR ኮድ</h4>
-      <img id="qrImageTag" src="" style="width: 170px; height: 170px; background: #fff; padding: 10px; border-radius: 14px; margin: 10px auto; display: block;" alt="QR Code">
-      <button type="button" class="btn" style="background: #4f46e5; color: #fff; width: auto; padding: 10px 24px;" onclick="openQRDownloadModal()">QR ኮድ አውርድ 📥</button>
-    </div>
-
-    <div style="margin-top: 30px; border-top: 1px dashed #334155; padding-top: 20px;">
-      <div class="quiz-box">
-        <h4 style="color: #38bdf8; margin-top: 0;">🎯 7 ጥያቄዎች ስማርት መጽሐፍ መራጭ</h4>
-        <div class="quiz-grid">
-          <div class="quiz-item"><label>1. ዋና ዘርፍ፦</label><select id="q1"><option value="nlp">NLP</option><option value="sales">ሽያጭ</option><option value="network">ኔትወርክ</option><option value="global">ዓለም አቀፍ</option><option value="local">ሀገር ውስጥ</option></select></div>
-          <div class="quiz-item"><label>2. እንቅፋት፦</label><select id="q2"><option value="nlp">ፍርሃት</option><option value
